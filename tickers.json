@@ -1,0 +1,433 @@
+{
+  "asOf": "2026-12-10",
+  "usdinr": 92.96,
+  "tickers": [
+    {
+      "ticker": "JUNIORBEES",
+      "broker": "Upstox",
+      "ccy": "INR",
+      "assetClass": "ETF",
+      "financial": "N"
+    },
+    {
+      "ticker": "GOLDBEES",
+      "broker": "Upstox",
+      "ccy": "INR",
+      "assetClass": "Gold ETF",
+      "financial": "N"
+    },
+    {
+      "ticker": "NVDA",
+      "broker": "Upstox",
+      "ccy": "USD",
+      "assetClass": "Stock",
+      "financial": "N"
+    },
+    {
+      "ticker": "SBIN",
+      "broker": "Upstox",
+      "ccy": "INR",
+      "assetClass": "Stock",
+      "financial": "Y"
+    },
+    {
+      "ticker": "BEL",
+      "broker": "Upstox",
+      "ccy": "INR",
+      "assetClass": "Stock",
+      "financial": "N"
+    },
+    {
+      "ticker": "ACMESOLAR",
+      "broker": "Upstox",
+      "ccy": "INR",
+      "assetClass": "Stock",
+      "financial": "N"
+    },
+    {
+      "ticker": "MONQ50",
+      "broker": "Upstox",
+      "ccy": "INR",
+      "assetClass": "ETF",
+      "financial": "N"
+    },
+    {
+      "ticker": "MANKIND",
+      "broker": "Upstox",
+      "ccy": "INR",
+      "assetClass": "Stock",
+      "financial": "N"
+    },
+    {
+      "ticker": "MID150BEES",
+      "broker": "Upstox",
+      "ccy": "INR",
+      "assetClass": "ETF",
+      "financial": "N"
+    },
+    {
+      "ticker": "MODEFENCE",
+      "broker": "Upstox",
+      "ccy": "INR",
+      "assetClass": "ETF",
+      "financial": "N"
+    },
+    {
+      "ticker": "SILVERBEES",
+      "broker": "Upstox",
+      "ccy": "INR",
+      "assetClass": "ETF",
+      "financial": "N"
+    },
+    {
+      "ticker": "GROWW",
+      "broker": "Upstox",
+      "ccy": "INR",
+      "assetClass": "Stock",
+      "financial": "N"
+    },
+    {
+      "ticker": "MON100",
+      "broker": "Upstox",
+      "ccy": "INR",
+      "assetClass": "ETF",
+      "financial": "N"
+    },
+    {
+      "ticker": "TATAGOLD",
+      "broker": "Upstox",
+      "ccy": "INR",
+      "assetClass": "Gold ETF",
+      "financial": "N"
+    },
+    {
+      "ticker": "RBLBANK",
+      "broker": "Upstox",
+      "ccy": "INR",
+      "assetClass": "Stock",
+      "financial": "Y"
+    },
+    {
+      "ticker": "M&M",
+      "broker": "Upstox",
+      "ccy": "INR",
+      "assetClass": "Stock",
+      "financial": "N"
+    },
+    {
+      "ticker": "HDFCBANK",
+      "broker": "Upstox",
+      "ccy": "INR",
+      "assetClass": "Stock",
+      "financial": "Y"
+    },
+    {
+      "ticker": "ETERNAL",
+      "broker": "Upstox",
+      "ccy": "INR",
+      "assetClass": "Stock",
+      "financial": "N"
+    },
+    {
+      "ticker": "SETFNIF50",
+      "broker": "Upstox",
+      "ccy": "INR",
+      "assetClass": "ETF",
+      "financial": "N"
+    },
+    {
+      "ticker": "VBL",
+      "broker": "Upstox",
+      "ccy": "INR",
+      "assetClass": "Stock",
+      "financial": "N"
+    },
+    {
+      "ticker": "SHAKTIPUMP",
+      "broker": "Upstox",
+      "ccy": "INR",
+      "assetClass": "Stock",
+      "financial": "N"
+    },
+    {
+      "ticker": "SILVERADD",
+      "broker": "Upstox",
+      "ccy": "INR",
+      "assetClass": "ETF",
+      "financial": "N"
+    },
+    {
+      "ticker": "NATIONALUM",
+      "broker": "Upstox",
+      "ccy": "INR",
+      "assetClass": "Stock",
+      "financial": "N"
+    },
+    {
+      "ticker": "SONATSOFTW",
+      "broker": "Upstox",
+      "ccy": "INR",
+      "assetClass": "Stock",
+      "financial": "N"
+    },
+    {
+      "ticker": "IMFA",
+      "broker": "Upstox",
+      "ccy": "INR",
+      "assetClass": "Stock",
+      "financial": "N"
+    },
+    {
+      "ticker": "AUBANK",
+      "broker": "Upstox",
+      "ccy": "INR",
+      "assetClass": "Stock",
+      "financial": "Y"
+    },
+    {
+      "ticker": "HINDCOPPER",
+      "broker": "Upstox",
+      "ccy": "INR",
+      "assetClass": "Stock",
+      "financial": "N"
+    },
+    {
+      "ticker": "TMCV",
+      "broker": "Upstox",
+      "ccy": "INR",
+      "assetClass": "Stock",
+      "financial": "N"
+    },
+    {
+      "ticker": "TMPV",
+      "broker": "Upstox",
+      "ccy": "INR",
+      "assetClass": "Stock",
+      "financial": "N"
+    },
+    {
+      "ticker": "SUZLON",
+      "broker": "Upstox",
+      "ccy": "INR",
+      "assetClass": "Stock",
+      "financial": "N"
+    },
+    {
+      "ticker": "LLOYDSME",
+      "broker": "Upstox",
+      "ccy": "INR",
+      "assetClass": "Stock",
+      "financial": "N"
+    },
+    {
+      "ticker": "WABAG",
+      "broker": "Upstox",
+      "ccy": "INR",
+      "assetClass": "Stock",
+      "financial": "N"
+    },
+    {
+      "ticker": "BHEL",
+      "broker": "Upstox",
+      "ccy": "INR",
+      "assetClass": "Stock",
+      "financial": "N"
+    },
+    {
+      "ticker": "SEACOAST",
+      "broker": "Upstox",
+      "ccy": "INR",
+      "assetClass": "Stock",
+      "financial": "N"
+    },
+    {
+      "ticker": "TATASTEEL",
+      "broker": "Upstox",
+      "ccy": "INR",
+      "assetClass": "Stock",
+      "financial": "N"
+    },
+    {
+      "ticker": "MOFMIDCAP",
+      "broker": "Groww",
+      "ccy": "INR",
+      "assetClass": "MF",
+      "financial": "N"
+    },
+    {
+      "ticker": "NIFTYBEES",
+      "broker": "Groww",
+      "ccy": "INR",
+      "assetClass": "ETF",
+      "financial": "N"
+    },
+    {
+      "ticker": "BANDHAN-N50",
+      "broker": "Groww",
+      "ccy": "INR",
+      "assetClass": "MF",
+      "financial": "N"
+    },
+    {
+      "ticker": "ICICI-OVERNIGHT",
+      "broker": "Groww",
+      "ccy": "INR",
+      "assetClass": "Liquid/Debt",
+      "financial": "N"
+    },
+    {
+      "ticker": "ALPHAETF",
+      "broker": "Groww",
+      "ccy": "INR",
+      "assetClass": "ETF",
+      "financial": "N"
+    },
+    {
+      "ticker": "MOM30IETF",
+      "broker": "Groww",
+      "ccy": "INR",
+      "assetClass": "ETF",
+      "financial": "N"
+    },
+    {
+      "ticker": "SILVERIETF",
+      "broker": "Groww",
+      "ccy": "INR",
+      "assetClass": "ETF",
+      "financial": "N"
+    },
+    {
+      "ticker": "AUTOBEES",
+      "broker": "Groww",
+      "ccy": "INR",
+      "assetClass": "ETF",
+      "financial": "N"
+    },
+    {
+      "ticker": "ITBEES",
+      "broker": "Groww",
+      "ccy": "INR",
+      "assetClass": "ETF",
+      "financial": "N"
+    },
+    {
+      "ticker": "LIQUIDCASE",
+      "broker": "Groww",
+      "ccy": "INR",
+      "assetClass": "Liquid/Debt",
+      "financial": "N"
+    },
+    {
+      "ticker": "MAKEINDIA",
+      "broker": "Groww",
+      "ccy": "INR",
+      "assetClass": "ETF",
+      "financial": "N"
+    },
+    {
+      "ticker": "HEALTHY",
+      "broker": "Groww",
+      "ccy": "INR",
+      "assetClass": "ETF",
+      "financial": "N"
+    },
+    {
+      "ticker": "MARICO",
+      "broker": "Groww",
+      "ccy": "INR",
+      "assetClass": "Stock",
+      "financial": "N"
+    },
+    {
+      "ticker": "ADANIPORTS",
+      "broker": "Groww",
+      "ccy": "INR",
+      "assetClass": "Stock",
+      "financial": "N"
+    },
+    {
+      "ticker": "ICICIAUTO",
+      "broker": "Groww",
+      "ccy": "INR",
+      "assetClass": "ETF",
+      "financial": "N"
+    },
+    {
+      "ticker": "ICICIGOLD",
+      "broker": "Groww",
+      "ccy": "INR",
+      "assetClass": "Gold ETF",
+      "financial": "N"
+    },
+    {
+      "ticker": "NAM-INDIA",
+      "broker": "ICICI Direct",
+      "ccy": "INR",
+      "assetClass": "Stock",
+      "financial": "N"
+    },
+    {
+      "ticker": "KOLTEPATIL",
+      "broker": "ICICI Direct",
+      "ccy": "INR",
+      "assetClass": "Stock",
+      "financial": "N"
+    },
+    {
+      "ticker": "KERNEX",
+      "broker": "ICICI Direct",
+      "ccy": "INR",
+      "assetClass": "Stock",
+      "financial": "N"
+    },
+    {
+      "ticker": "BHARTIARTL",
+      "broker": "Angel One",
+      "ccy": "INR",
+      "assetClass": "Stock",
+      "financial": "N"
+    },
+    {
+      "ticker": "UTLSOLAR",
+      "broker": "Angel One",
+      "ccy": "INR",
+      "assetClass": "Stock",
+      "financial": "N"
+    },
+    {
+      "ticker": "GOLDCASE",
+      "broker": "Zerodha",
+      "ccy": "INR",
+      "assetClass": "Gold ETF",
+      "financial": "N"
+    },
+    {
+      "ticker": "VOO",
+      "broker": "INDmoney (US)",
+      "ccy": "USD",
+      "assetClass": "ETF",
+      "financial": "N"
+    },
+    {
+      "ticker": "QQQM",
+      "broker": "INDmoney (US)",
+      "ccy": "USD",
+      "assetClass": "ETF",
+      "financial": "N"
+    },
+    {
+      "ticker": "SOXL",
+      "broker": "INDmoney (US)",
+      "ccy": "USD",
+      "assetClass": "ETF",
+      "financial": "N"
+    },
+    {
+      "ticker": "SPCX",
+      "broker": "INDmoney (US)",
+      "ccy": "USD",
+      "assetClass": "ETF",
+      "financial": "N"
+    }
+  ]
+}
