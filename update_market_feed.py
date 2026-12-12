@@ -1,6 +1,4 @@
 import json
-import math
-import re
 from datetime import datetime, timezone, timedelta
 import pandas as pd
 import requests
@@ -9,7 +7,6 @@ from bs4 import BeautifulSoup
 
 IST = timezone(timedelta(hours=5, minutes=30))
 
-# Special ticker mappings for Indian ETFs / BSE-only stocks / Mutual Funds
 SPECIAL_MAP = {
     "SEACOAST": ("yfinance", "SEACOAST.BO"),
     "ICICIAUTO": ("yfinance", "ICICIAUTO.NS"),
@@ -24,7 +21,6 @@ SPECIAL_MAP = {
     "TATAGOLD": ("yfinance", "TATAGOLD.NS"),
     "ICICIFMCG": ("yfinance", "ICICIFMCG.NS"),
     "ITBEES": ("yfinance", "ITBEES.NS"),
-    # AMFI Mutual Fund search keywords (matched against AMFI NAVAll.txt)
     "BANDHAN-N50": ("amfi", "Bandhan Nifty 50 Index Fund - Direct Plan - Growth"),
     "MOFMIDCAP": ("amfi", "Motilal Oswal Midcap Fund - Direct Plan Growth"),
     "ICICI-OVERNIGHT": ("amfi", "ICICI Prudential Overnight Fund - Direct Plan - Growth"),
@@ -59,8 +55,7 @@ def fetch_amfi_navs():
             if len(parts) >= 5:
                 scheme_name = parts[3].strip().lower()
                 try:
-                    nav_val = float(parts[4].strip())
-                    navs[scheme_name] = nav_val
+                    navs[scheme_name] = float(parts[4].strip())
                 except ValueError:
                     continue
     except Exception as e:
@@ -69,14 +64,13 @@ def fetch_amfi_navs():
 
 
 def fetch_screener_fundamentals(ticker: str):
-    """Fetch ROCE/ROE, YoY profit growth, Debt/Equity, and P/E from Screener.in for Indian stocks."""
     out = {}
     try:
         url = f"https://www.screener.in/company/{ticker}/consolidated/"
-        resp = requests.get(url, headers=HEADERS, timeout=15)
+        resp = requests.get(url, headers=HEADERS, timeout=12)
         if resp.status_code != 200 or "ROCE" not in resp.text:
             url = f"https://www.screener.in/company/{ticker}/"
-            resp = requests.get(url, headers=HEADERS, timeout=15)
+            resp = requests.get(url, headers=HEADERS, timeout=12)
         if resp.status_code != 200:
             return out
 
@@ -106,11 +100,32 @@ def fetch_screener_fundamentals(ticker: str):
     return out
 
 
+def normalize_items(raw):
+    if isinstance(raw, dict):
+        raw = raw.get("tickers") or raw.get("holdings") or list(raw.values())
+    items = []
+    for entry in raw:
+        if isinstance(entry, str):
+            items.append({"t": entry.strip().upper(), "ccy": "INR", "ac": "Stock", "fin": "N"})
+        elif isinstance(entry, dict):
+            ticker = entry.get("t") or entry.get("ticker") or entry.get("symbol")
+            if ticker:
+                items.append({
+                    "t": str(ticker).strip().upper(),
+                    "ccy": str(entry.get("ccy") or entry.get("currency") or "INR").upper(),
+                    "ac": str(entry.get("ac") or entry.get("assetClass") or "Stock"),
+                    "fin": str(entry.get("fin") or entry.get("financial") or "N").upper(),
+                })
+    return items
+
+
 def main():
     with open("tickers.json", "r", encoding="utf-8") as f:
         raw = json.load(f)
 
-    items = raw if isinstance(raw, list) else raw.get("tickers", [])
+    items = normalize_items(raw)
+    print(f"Loaded {len(items)} tickers from tickers.json")
+
     existing_feed = {}
     try:
         with open("market_feed.json", "r", encoding="utf-8") as f:
@@ -118,7 +133,6 @@ def main():
     except Exception:
         pass
 
-    # 1. Fetch USD/INR rate
     usdinr = 92.96
     try:
         fx_hist = yf.Ticker("USDINR=X").history(period="5d")
@@ -127,44 +141,40 @@ def main():
     except Exception as e:
         print("FX fallback used:", e)
 
-    # 2. Fetch AMFI NAVs for mutual funds
     amfi_navs = fetch_amfi_navs()
 
-    # 3. Map every ticker to its Yahoo Finance symbol
     yf_symbols = {}
     for item in items:
-        t = item["t"].strip().upper()
-        ccy = item.get("ccy", "INR").upper()
-        ac = item.get("ac", "Stock")
+        t = item["t"]
         if t in SPECIAL_MAP:
             kind, target = SPECIAL_MAP[t]
             if kind == "yfinance":
                 yf_symbols[t] = target
-        elif ccy == "USD" or "US" in ac:
+        elif item["ccy"] == "USD" or "US" in item["ac"]:
             yf_symbols[t] = t
         else:
             yf_symbols[t] = f"{t}.NS"
 
     unique_yf = sorted(set(yf_symbols.values()))
-    hist_data = yf.download(
-        unique_yf,
-        period="15mo",
-        interval="1d",
-        group_by="ticker",
-        auto_adjust=True,
-        progress=False,
-        threads=True,
-    )
+    hist_data = pd.DataFrame()
+    if unique_yf:
+        hist_data = yf.download(
+            unique_yf,
+            period="15mo",
+            interval="1d",
+            group_by="ticker",
+            auto_adjust=True,
+            progress=False,
+            threads=True,
+        )
 
     quotes = {}
     for item in items:
-        t = item["t"].strip().upper()
-        ac = item.get("ac", "Stock")
-        fin = item.get("fin", "N")
-        prev = existing_feed.get(t, {})
-        entry = dict(prev)
+        t = item["t"]
+        ac = item["ac"]
+        fin = item["fin"]
+        entry = dict(existing_feed.get(t, {}))
 
-        # Mutual Fund via AMFI
         if t in SPECIAL_MAP and SPECIAL_MAP[t][0] == "amfi":
             query = SPECIAL_MAP[t][1].lower()
             matched_nav = next((v for k, v in amfi_navs.items() if query in k), None)
@@ -173,43 +183,49 @@ def main():
             quotes[t] = entry
             continue
 
-        # Equity / ETF via Yahoo Finance
         sym = yf_symbols.get(t)
         try:
-            df_sym = hist_data[sym] if len(unique_yf) > 1 else hist_data
-            df_sym = df_sym.dropna(subset=["Close"])
-            if not df_sym.empty:
-                closes = df_sym["Close"]
-                cmp_val = float(closes.iloc[-1])
-                entry["cmp"] = round(cmp_val, 4 if cmp_val < 20 else 2)
+            if not hist_data.empty and sym:
+                if isinstance(hist_data.columns, pd.MultiIndex):
+                    df_sym = (
+                        hist_data[sym].dropna(subset=["Close"])
+                        if sym in hist_data.columns.get_level_values(0)
+                        else pd.DataFrame()
+                    )
+                else:
+                    df_sym = hist_data.dropna(subset=["Close"])
 
-                if len(closes) >= 50:
-                    entry["ma50"] = round(float(closes.tail(50).mean()), 2)
-                if len(closes) >= 200:
-                    entry["ma200"] = round(float(closes.tail(200).mean()), 2)
+                if not df_sym.empty:
+                    closes = df_sym["Close"]
+                    cmp_val = float(closes.iloc[-1])
+                    entry["cmp"] = round(cmp_val, 4 if cmp_val < 20 else 2)
 
-                rsi_val = compute_rsi(closes, 14)
-                if rsi_val is not None:
-                    entry["rsi"] = rsi_val
+                    if len(closes) >= 50:
+                        entry["ma50"] = round(float(closes.tail(50).mean()), 2)
+                    if len(closes) >= 200:
+                        entry["ma200"] = round(float(closes.tail(200).mean()), 2)
 
-                win_52w = df_sym.tail(252)
-                h52 = float(win_52w["High"].max()) if "High" in win_52w else float(closes.tail(252).max())
-                l52 = float(win_52w["Low"].min()) if "Low" in win_52w else float(closes.tail(252).min())
-                entry["h52"] = round(max(h52, cmp_val), 2)
-                entry["l52"] = round(min(l52, cmp_val), 2)
+                    rsi_val = compute_rsi(closes, 14)
+                    if rsi_val is not None:
+                        entry["rsi"] = rsi_val
 
-                if len(closes) > 63:
-                    entry["r3m"] = round((cmp_val / float(closes.iloc[-64]) - 1) * 100, 2)
-                if len(closes) > 126:
-                    entry["r6m"] = round((cmp_val / float(closes.iloc[-127]) - 1) * 100, 2)
-                if len(closes) > 250:
-                    idx_12m = -252 if len(closes) >= 252 else 0
-                    entry["r12m"] = round((cmp_val / float(closes.iloc[idx_12m]) - 1) * 100, 2)
+                    win_52w = df_sym.tail(252)
+                    h52 = float(win_52w["High"].max()) if "High" in win_52w else float(closes.tail(252).max())
+                    l52 = float(win_52w["Low"].min()) if "Low" in win_52w else float(closes.tail(252).min())
+                    entry["h52"] = round(max(h52, cmp_val), 2)
+                    entry["l52"] = round(min(l52, cmp_val), 2)
+
+                    if len(closes) > 63:
+                        entry["r3m"] = round((cmp_val / float(closes.iloc[-64]) - 1) * 100, 2)
+                    if len(closes) > 126:
+                        entry["r6m"] = round((cmp_val / float(closes.iloc[-127]) - 1) * 100, 2)
+                    if len(closes) > 250:
+                        idx_12m = -252 if len(closes) >= 252 else 0
+                        entry["r12m"] = round((cmp_val / float(closes.iloc[idx_12m]) - 1) * 100, 2)
         except Exception as e:
             print(f"Price fetch warning for {t} ({sym}): {e}")
 
-        # Refresh fundamentals for Indian stocks
-        if ac == "Stock" and item.get("ccy", "INR").upper() == "INR":
+        if ac == "Stock" and item["ccy"] == "INR":
             fund = fetch_screener_fundamentals(t)
             if fin == "Y" and "roe" in fund:
                 entry["roce"] = fund["roe"]
@@ -232,7 +248,7 @@ def main():
 
     with open("market_feed.json", "w", encoding="utf-8") as f:
         json.dump(payload, f, ensure_ascii=False, indent=2)
-    print(f"Updated market_feed.json with {len(quotes)} symbols at {payload['updatedAt']}")
+    print(f"Successfully wrote market_feed.json with {len(quotes)} symbols at {payload['updatedAt']}")
 
 
 if __name__ == "__main__":
