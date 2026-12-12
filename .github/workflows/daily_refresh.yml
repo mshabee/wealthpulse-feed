@@ -1,0 +1,40 @@
+name: Refresh WealthPulse Market Feed
+
+on:
+  workflow_dispatch:
+  schedule:
+    # 4:30 PM IST (11:00 UTC) Mon-Fri after NSE/BSE close
+    - cron: "0 11 * * 1-5"
+    # 3:00 AM IST (21:30 UTC) Tue-Sat after US market close
+    - cron: "30 21 * * 1-5"
+
+permissions:
+  contents: write
+
+jobs:
+  update-feed:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: |
+          pip install --upgrade pip
+          pip install yfinance pandas requests beautifulsoup4
+
+      - name: Run market feed updater
+        run: python update_market_feed.py
+
+      - name: Commit updated market_feed.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add market_feed.json
+          git diff --staged --quiet || git commit -m "chore: update market_feed.json [skip ci]"
+          git push
