@@ -1,433 +1,551 @@
-{
-  "asOf": "2026-12-10",
-  "usdinr": 92.96,
-  "tickers": [
-    {
-      "ticker": "JUNIORBEES",
-      "broker": "Upstox",
-      "ccy": "INR",
-      "assetClass": "ETF",
-      "financial": "N"
-    },
-    {
-      "ticker": "GOLDBEES",
-      "broker": "Upstox",
-      "ccy": "INR",
-      "assetClass": "Gold ETF",
-      "financial": "N"
-    },
-    {
-      "ticker": "NVDA",
-      "broker": "Upstox",
-      "ccy": "USD",
-      "assetClass": "Stock",
-      "financial": "N"
-    },
-    {
-      "ticker": "SBIN",
-      "broker": "Upstox",
-      "ccy": "INR",
-      "assetClass": "Stock",
-      "financial": "Y"
-    },
-    {
-      "ticker": "BEL",
-      "broker": "Upstox",
-      "ccy": "INR",
-      "assetClass": "Stock",
-      "financial": "N"
-    },
-    {
-      "ticker": "ACMESOLAR",
-      "broker": "Upstox",
-      "ccy": "INR",
-      "assetClass": "Stock",
-      "financial": "N"
-    },
-    {
-      "ticker": "MONQ50",
-      "broker": "Upstox",
-      "ccy": "INR",
-      "assetClass": "ETF",
-      "financial": "N"
-    },
-    {
-      "ticker": "MANKIND",
-      "broker": "Upstox",
-      "ccy": "INR",
-      "assetClass": "Stock",
-      "financial": "N"
-    },
-    {
-      "ticker": "MID150BEES",
-      "broker": "Upstox",
-      "ccy": "INR",
-      "assetClass": "ETF",
-      "financial": "N"
-    },
-    {
-      "ticker": "MODEFENCE",
-      "broker": "Upstox",
-      "ccy": "INR",
-      "assetClass": "ETF",
-      "financial": "N"
-    },
-    {
-      "ticker": "SILVERBEES",
-      "broker": "Upstox",
-      "ccy": "INR",
-      "assetClass": "ETF",
-      "financial": "N"
-    },
-    {
-      "ticker": "GROWW",
-      "broker": "Upstox",
-      "ccy": "INR",
-      "assetClass": "Stock",
-      "financial": "N"
-    },
-    {
-      "ticker": "MON100",
-      "broker": "Upstox",
-      "ccy": "INR",
-      "assetClass": "ETF",
-      "financial": "N"
-    },
-    {
-      "ticker": "TATAGOLD",
-      "broker": "Upstox",
-      "ccy": "INR",
-      "assetClass": "Gold ETF",
-      "financial": "N"
-    },
-    {
-      "ticker": "RBLBANK",
-      "broker": "Upstox",
-      "ccy": "INR",
-      "assetClass": "Stock",
-      "financial": "Y"
-    },
-    {
-      "ticker": "M&M",
-      "broker": "Upstox",
-      "ccy": "INR",
-      "assetClass": "Stock",
-      "financial": "N"
-    },
-    {
-      "ticker": "HDFCBANK",
-      "broker": "Upstox",
-      "ccy": "INR",
-      "assetClass": "Stock",
-      "financial": "Y"
-    },
-    {
-      "ticker": "ETERNAL",
-      "broker": "Upstox",
-      "ccy": "INR",
-      "assetClass": "Stock",
-      "financial": "N"
-    },
-    {
-      "ticker": "SETFNIF50",
-      "broker": "Upstox",
-      "ccy": "INR",
-      "assetClass": "ETF",
-      "financial": "N"
-    },
-    {
-      "ticker": "VBL",
-      "broker": "Upstox",
-      "ccy": "INR",
-      "assetClass": "Stock",
-      "financial": "N"
-    },
-    {
-      "ticker": "SHAKTIPUMP",
-      "broker": "Upstox",
-      "ccy": "INR",
-      "assetClass": "Stock",
-      "financial": "N"
-    },
-    {
-      "ticker": "SILVERADD",
-      "broker": "Upstox",
-      "ccy": "INR",
-      "assetClass": "ETF",
-      "financial": "N"
-    },
-    {
-      "ticker": "NATIONALUM",
-      "broker": "Upstox",
-      "ccy": "INR",
-      "assetClass": "Stock",
-      "financial": "N"
-    },
-    {
-      "ticker": "SONATSOFTW",
-      "broker": "Upstox",
-      "ccy": "INR",
-      "assetClass": "Stock",
-      "financial": "N"
-    },
-    {
-      "ticker": "IMFA",
-      "broker": "Upstox",
-      "ccy": "INR",
-      "assetClass": "Stock",
-      "financial": "N"
-    },
-    {
-      "ticker": "AUBANK",
-      "broker": "Upstox",
-      "ccy": "INR",
-      "assetClass": "Stock",
-      "financial": "Y"
-    },
-    {
-      "ticker": "HINDCOPPER",
-      "broker": "Upstox",
-      "ccy": "INR",
-      "assetClass": "Stock",
-      "financial": "N"
-    },
-    {
-      "ticker": "TMCV",
-      "broker": "Upstox",
-      "ccy": "INR",
-      "assetClass": "Stock",
-      "financial": "N"
-    },
-    {
-      "ticker": "TMPV",
-      "broker": "Upstox",
-      "ccy": "INR",
-      "assetClass": "Stock",
-      "financial": "N"
-    },
-    {
-      "ticker": "SUZLON",
-      "broker": "Upstox",
-      "ccy": "INR",
-      "assetClass": "Stock",
-      "financial": "N"
-    },
-    {
-      "ticker": "LLOYDSME",
-      "broker": "Upstox",
-      "ccy": "INR",
-      "assetClass": "Stock",
-      "financial": "N"
-    },
-    {
-      "ticker": "WABAG",
-      "broker": "Upstox",
-      "ccy": "INR",
-      "assetClass": "Stock",
-      "financial": "N"
-    },
-    {
-      "ticker": "BHEL",
-      "broker": "Upstox",
-      "ccy": "INR",
-      "assetClass": "Stock",
-      "financial": "N"
-    },
-    {
-      "ticker": "SEACOAST",
-      "broker": "Upstox",
-      "ccy": "INR",
-      "assetClass": "Stock",
-      "financial": "N"
-    },
-    {
-      "ticker": "TATASTEEL",
-      "broker": "Upstox",
-      "ccy": "INR",
-      "assetClass": "Stock",
-      "financial": "N"
-    },
-    {
-      "ticker": "MOFMIDCAP",
-      "broker": "Groww",
-      "ccy": "INR",
-      "assetClass": "MF",
-      "financial": "N"
-    },
-    {
-      "ticker": "NIFTYBEES",
-      "broker": "Groww",
-      "ccy": "INR",
-      "assetClass": "ETF",
-      "financial": "N"
-    },
-    {
-      "ticker": "BANDHAN-N50",
-      "broker": "Groww",
-      "ccy": "INR",
-      "assetClass": "MF",
-      "financial": "N"
-    },
-    {
-      "ticker": "ICICI-OVERNIGHT",
-      "broker": "Groww",
-      "ccy": "INR",
-      "assetClass": "Liquid/Debt",
-      "financial": "N"
-    },
-    {
-      "ticker": "ALPHAETF",
-      "broker": "Groww",
-      "ccy": "INR",
-      "assetClass": "ETF",
-      "financial": "N"
-    },
-    {
-      "ticker": "MOM30IETF",
-      "broker": "Groww",
-      "ccy": "INR",
-      "assetClass": "ETF",
-      "financial": "N"
-    },
-    {
-      "ticker": "SILVERIETF",
-      "broker": "Groww",
-      "ccy": "INR",
-      "assetClass": "ETF",
-      "financial": "N"
-    },
-    {
-      "ticker": "AUTOBEES",
-      "broker": "Groww",
-      "ccy": "INR",
-      "assetClass": "ETF",
-      "financial": "N"
-    },
-    {
-      "ticker": "ITBEES",
-      "broker": "Groww",
-      "ccy": "INR",
-      "assetClass": "ETF",
-      "financial": "N"
-    },
-    {
-      "ticker": "LIQUIDCASE",
-      "broker": "Groww",
-      "ccy": "INR",
-      "assetClass": "Liquid/Debt",
-      "financial": "N"
-    },
-    {
-      "ticker": "MAKEINDIA",
-      "broker": "Groww",
-      "ccy": "INR",
-      "assetClass": "ETF",
-      "financial": "N"
-    },
-    {
-      "ticker": "HEALTHY",
-      "broker": "Groww",
-      "ccy": "INR",
-      "assetClass": "ETF",
-      "financial": "N"
-    },
-    {
-      "ticker": "MARICO",
-      "broker": "Groww",
-      "ccy": "INR",
-      "assetClass": "Stock",
-      "financial": "N"
-    },
-    {
-      "ticker": "ADANIPORTS",
-      "broker": "Groww",
-      "ccy": "INR",
-      "assetClass": "Stock",
-      "financial": "N"
-    },
-    {
-      "ticker": "ICICIAUTO",
-      "broker": "Groww",
-      "ccy": "INR",
-      "assetClass": "ETF",
-      "financial": "N"
-    },
-    {
-      "ticker": "ICICIGOLD",
-      "broker": "Groww",
-      "ccy": "INR",
-      "assetClass": "Gold ETF",
-      "financial": "N"
-    },
-    {
-      "ticker": "NAM-INDIA",
-      "broker": "ICICI Direct",
-      "ccy": "INR",
-      "assetClass": "Stock",
-      "financial": "N"
-    },
-    {
-      "ticker": "KOLTEPATIL",
-      "broker": "ICICI Direct",
-      "ccy": "INR",
-      "assetClass": "Stock",
-      "financial": "N"
-    },
-    {
-      "ticker": "KERNEX",
-      "broker": "ICICI Direct",
-      "ccy": "INR",
-      "assetClass": "Stock",
-      "financial": "N"
-    },
-    {
-      "ticker": "BHARTIARTL",
-      "broker": "Angel One",
-      "ccy": "INR",
-      "assetClass": "Stock",
-      "financial": "N"
-    },
-    {
-      "ticker": "UTLSOLAR",
-      "broker": "Angel One",
-      "ccy": "INR",
-      "assetClass": "Stock",
-      "financial": "N"
-    },
-    {
-      "ticker": "GOLDCASE",
-      "broker": "Zerodha",
-      "ccy": "INR",
-      "assetClass": "Gold ETF",
-      "financial": "N"
-    },
-    {
-      "ticker": "VOO",
-      "broker": "INDmoney (US)",
-      "ccy": "USD",
-      "assetClass": "ETF",
-      "financial": "N"
-    },
-    {
-      "ticker": "QQQM",
-      "broker": "INDmoney (US)",
-      "ccy": "USD",
-      "assetClass": "ETF",
-      "financial": "N"
-    },
-    {
-      "ticker": "SOXL",
-      "broker": "INDmoney (US)",
-      "ccy": "USD",
-      "assetClass": "ETF",
-      "financial": "N"
-    },
-    {
-      "ticker": "SPCX",
-      "broker": "INDmoney (US)",
-      "ccy": "USD",
-      "assetClass": "ETF",
-      "financial": "N"
-    }
-  ]
-}
+[
+  {
+    "ticker": "MODEFENCE",
+    "name": "Motilal Nifty India Defence ETF",
+    "broker": "Upstox",
+    "sector": "Defence",
+    "ccy": "INR",
+    "assetClass": "Sector ETF",
+    "financial": "N"
+  },
+  {
+    "ticker": "MANKIND",
+    "name": "Mankind Pharma",
+    "broker": "Upstox",
+    "sector": "Pharma",
+    "ccy": "INR",
+    "assetClass": "Stock",
+    "financial": "N"
+  },
+  {
+    "ticker": "ACMESOLAR",
+    "name": "ACME Solar Holdings",
+    "broker": "Upstox",
+    "sector": "Renewable Energy",
+    "ccy": "INR",
+    "assetClass": "Stock",
+    "financial": "N"
+  },
+  {
+    "ticker": "MOTHERSON",
+    "name": "Samvardhana Motherson",
+    "broker": "Upstox",
+    "sector": "Auto Ancillary",
+    "ccy": "INR",
+    "assetClass": "Stock",
+    "financial": "N"
+  },
+  {
+    "ticker": "JUNIORBEES",
+    "name": "Nippon Nifty Next 50 ETF",
+    "broker": "Upstox",
+    "sector": "Broad Index",
+    "ccy": "INR",
+    "assetClass": "ETF",
+    "financial": "N"
+  },
+  {
+    "ticker": "MOM100",
+    "name": "Motilal Nifty Midcap Momentum 100 ETF",
+    "broker": "Upstox",
+    "sector": "Factor (Momentum)",
+    "ccy": "INR",
+    "assetClass": "ETF",
+    "financial": "N"
+  },
+  {
+    "ticker": "ETERNAL",
+    "name": "Eternal (Zomato)",
+    "broker": "Upstox",
+    "sector": "Consumer Internet",
+    "ccy": "INR",
+    "assetClass": "Stock",
+    "financial": "N"
+  },
+  {
+    "ticker": "DLF",
+    "name": "DLF",
+    "broker": "Upstox",
+    "sector": "Real Estate",
+    "ccy": "INR",
+    "assetClass": "Stock",
+    "financial": "N"
+  },
+  {
+    "ticker": "SCHNEIDER",
+    "name": "Schneider Electric Infra",
+    "broker": "Upstox",
+    "sector": "Power Equipment",
+    "ccy": "INR",
+    "assetClass": "Stock",
+    "financial": "N"
+  },
+  {
+    "ticker": "GNA",
+    "name": "GNA Axles",
+    "broker": "Upstox",
+    "sector": "Auto Ancillary",
+    "ccy": "INR",
+    "assetClass": "Stock",
+    "financial": "N"
+  },
+  {
+    "ticker": "MEDANTA",
+    "name": "Global Health (Medanta)",
+    "broker": "Upstox",
+    "sector": "Healthcare",
+    "ccy": "INR",
+    "assetClass": "Stock",
+    "financial": "N"
+  },
+  {
+    "ticker": "MARICO",
+    "name": "Marico",
+    "broker": "Upstox",
+    "sector": "FMCG",
+    "ccy": "INR",
+    "assetClass": "Stock",
+    "financial": "N"
+  },
+  {
+    "ticker": "BHEL",
+    "name": "BHEL",
+    "broker": "Upstox",
+    "sector": "Capital Goods",
+    "ccy": "INR",
+    "assetClass": "Stock",
+    "financial": "N"
+  },
+  {
+    "ticker": "MIDCAPETF",
+    "name": "Mirae Midcap ETF",
+    "broker": "Upstox",
+    "sector": "Broad Index",
+    "ccy": "INR",
+    "assetClass": "ETF",
+    "financial": "N"
+  },
+  {
+    "ticker": "LENSKART",
+    "name": "Lenskart Solutions",
+    "broker": "Upstox",
+    "sector": "Consumer/Retail",
+    "ccy": "INR",
+    "assetClass": "Stock",
+    "financial": "N"
+  },
+  {
+    "ticker": "ARVIND",
+    "name": "Arvind Ltd",
+    "broker": "Upstox",
+    "sector": "Textiles",
+    "ccy": "INR",
+    "assetClass": "Stock",
+    "financial": "N"
+  },
+  {
+    "ticker": "SBIN",
+    "name": "SBI",
+    "broker": "Upstox",
+    "sector": "Banking",
+    "ccy": "INR",
+    "assetClass": "Stock",
+    "financial": "Y"
+  },
+  {
+    "ticker": "GROWW",
+    "name": "Billionbrains Garage (Groww)",
+    "broker": "Upstox",
+    "sector": "Fintech/Brokerage",
+    "ccy": "INR",
+    "assetClass": "Stock",
+    "financial": "N"
+  },
+  {
+    "ticker": "INOXINDIA",
+    "name": "Inox India",
+    "broker": "Upstox",
+    "sector": "Industrial/Cryogenics",
+    "ccy": "INR",
+    "assetClass": "Stock",
+    "financial": "N"
+  },
+  {
+    "ticker": "ADANIPORTS",
+    "name": "Adani Ports",
+    "broker": "Upstox",
+    "sector": "Logistics/Ports",
+    "ccy": "INR",
+    "assetClass": "Stock",
+    "financial": "N"
+  },
+  {
+    "ticker": "BEL",
+    "name": "Bharat Electronics",
+    "broker": "Upstox",
+    "sector": "Defence",
+    "ccy": "INR",
+    "assetClass": "Stock",
+    "financial": "N"
+  },
+  {
+    "ticker": "BIOCON",
+    "name": "Biocon",
+    "broker": "Upstox",
+    "sector": "Pharma/Biotech",
+    "ccy": "INR",
+    "assetClass": "Stock",
+    "financial": "N"
+  },
+  {
+    "ticker": "RBLBANK",
+    "name": "RBL Bank",
+    "broker": "Upstox",
+    "sector": "Banking",
+    "ccy": "INR",
+    "assetClass": "Stock",
+    "financial": "Y"
+  },
+  {
+    "ticker": "ASHOKLEY",
+    "name": "Ashok Leyland",
+    "broker": "Upstox",
+    "sector": "Auto (CV)",
+    "ccy": "INR",
+    "assetClass": "Stock",
+    "financial": "N"
+  },
+  {
+    "ticker": "ATLANTAELE",
+    "name": "Atlanta Electricals",
+    "broker": "Upstox",
+    "sector": "Power Equipment",
+    "ccy": "INR",
+    "assetClass": "Stock",
+    "financial": "N"
+  },
+  {
+    "ticker": "CYIENTDLM",
+    "name": "Cyient DLM",
+    "broker": "Upstox",
+    "sector": "Electronics Mfg",
+    "ccy": "INR",
+    "assetClass": "Stock",
+    "financial": "N"
+  },
+  {
+    "ticker": "UTLSOLAR",
+    "name": "UTL Solar",
+    "broker": "Upstox",
+    "sector": "Renewable Energy",
+    "ccy": "INR",
+    "assetClass": "Stock",
+    "financial": "N"
+  },
+  {
+    "ticker": "METALIETF",
+    "name": "Metal ETF",
+    "broker": "Upstox",
+    "sector": "Metals",
+    "ccy": "INR",
+    "assetClass": "Sector ETF",
+    "financial": "N"
+  },
+  {
+    "ticker": "SONATSOFTW",
+    "name": "Sonata Software",
+    "broker": "Groww",
+    "sector": "IT",
+    "ccy": "INR",
+    "assetClass": "Stock",
+    "financial": "N"
+  },
+  {
+    "ticker": "MONQ50",
+    "name": "Motilal Nasdaq Q50 ETF",
+    "broker": "Groww",
+    "sector": "US Tech (Nasdaq)",
+    "ccy": "INR",
+    "assetClass": "Intl ETF",
+    "financial": "N"
+  },
+  {
+    "ticker": "BEL",
+    "name": "Bharat Electronics",
+    "broker": "Groww",
+    "sector": "Defence",
+    "ccy": "INR",
+    "assetClass": "Stock",
+    "financial": "N"
+  },
+  {
+    "ticker": "TATAGOLD",
+    "name": "Tata Gold ETF",
+    "broker": "Groww",
+    "sector": "Gold",
+    "ccy": "INR",
+    "assetClass": "Gold ETF",
+    "financial": "N"
+  },
+  {
+    "ticker": "ICICIAUTO",
+    "name": "ICICI Pru Nifty Auto ETF",
+    "broker": "Groww",
+    "sector": "Auto",
+    "ccy": "INR",
+    "assetClass": "Sector ETF",
+    "financial": "N"
+  },
+  {
+    "ticker": "ICICIFMCG",
+    "name": "ICICI Pru Nifty FMCG ETF",
+    "broker": "Groww",
+    "sector": "FMCG",
+    "ccy": "INR",
+    "assetClass": "Sector ETF",
+    "financial": "N"
+  },
+  {
+    "ticker": "HDFCBANK",
+    "name": "HDFC Bank",
+    "broker": "Groww",
+    "sector": "Banking",
+    "ccy": "INR",
+    "assetClass": "Stock",
+    "financial": "Y"
+  },
+  {
+    "ticker": "ITBEES",
+    "name": "Nippon Nifty IT ETF",
+    "broker": "Groww",
+    "sector": "IT",
+    "ccy": "INR",
+    "assetClass": "Sector ETF",
+    "financial": "N"
+  },
+  {
+    "ticker": "IMFA",
+    "name": "Indian Metals & Ferro Alloys",
+    "broker": "ICICI Direct",
+    "sector": "Metals/Ferro Alloys",
+    "ccy": "INR",
+    "assetClass": "Stock",
+    "financial": "N"
+  },
+  {
+    "ticker": "KPRMILL",
+    "name": "KPR Mill",
+    "broker": "ICICI Direct",
+    "sector": "Textiles",
+    "ccy": "INR",
+    "assetClass": "Stock",
+    "financial": "N"
+  },
+  {
+    "ticker": "GOLDBEES",
+    "name": "Nippon Gold BeES",
+    "broker": "ICICI Direct",
+    "sector": "Gold",
+    "ccy": "INR",
+    "assetClass": "Gold ETF",
+    "financial": "N"
+  },
+  {
+    "ticker": "TMCV",
+    "name": "Tata Motors (CV)",
+    "broker": "ICICI Direct",
+    "sector": "Auto (CV)",
+    "ccy": "INR",
+    "assetClass": "Stock",
+    "financial": "N"
+  },
+  {
+    "ticker": "NAM-INDIA",
+    "name": "Nippon Life India AMC",
+    "broker": "ICICI Direct",
+    "sector": "Asset Mgmt/Financials",
+    "ccy": "INR",
+    "assetClass": "Stock",
+    "financial": "N"
+  },
+  {
+    "ticker": "ICICIGOLD",
+    "name": "ICICI Pru Gold ETF",
+    "broker": "ICICI Direct",
+    "sector": "Gold",
+    "ccy": "INR",
+    "assetClass": "Gold ETF",
+    "financial": "N"
+  },
+  {
+    "ticker": "ASHOKA",
+    "name": "Ashoka Buildcon",
+    "broker": "ICICI Direct",
+    "sector": "Infra/EPC",
+    "ccy": "INR",
+    "assetClass": "Stock",
+    "financial": "N"
+  },
+  {
+    "ticker": "SUZLON",
+    "name": "Suzlon Energy",
+    "broker": "Angel One",
+    "sector": "Renewable/Capital Goods",
+    "ccy": "INR",
+    "assetClass": "Stock",
+    "financial": "N"
+  },
+  {
+    "ticker": "KOLTEPATIL",
+    "name": "Kolte Patil Developers",
+    "broker": "Angel One",
+    "sector": "Real Estate",
+    "ccy": "INR",
+    "assetClass": "Stock",
+    "financial": "N"
+  },
+  {
+    "ticker": "KERNEX",
+    "name": "Kernex Microsystems",
+    "broker": "Angel One",
+    "sector": "IT / Electronics",
+    "ccy": "INR",
+    "assetClass": "Stock",
+    "financial": "N"
+  },
+  {
+    "ticker": "MOFMIDCAP",
+    "name": "Motilal Oswal Midcap Fund",
+    "broker": "Angel One",
+    "sector": "Diversified Midcap",
+    "ccy": "INR",
+    "assetClass": "MF Midcap",
+    "financial": "N"
+  },
+  {
+    "ticker": "IRCTC",
+    "name": "IRCTC",
+    "broker": "Angel One",
+    "sector": "Travel Services",
+    "ccy": "INR",
+    "assetClass": "Stock",
+    "financial": "N"
+  },
+  {
+    "ticker": "SEACOAST",
+    "name": "Seacoast Shipping (LTP 0)",
+    "broker": "Angel One",
+    "sector": "Shipping",
+    "ccy": "INR",
+    "assetClass": "Stock",
+    "financial": "N"
+  },
+  {
+    "ticker": "ORIENTELEC",
+    "name": "Orient Electric",
+    "broker": "Zerodha",
+    "sector": "Consumer Durables",
+    "ccy": "INR",
+    "assetClass": "Stock",
+    "financial": "N"
+  },
+  {
+    "ticker": "NIFTYBEES",
+    "name": "Nippon Nifty BeES",
+    "broker": "Zerodha",
+    "sector": "Broad Index",
+    "ccy": "INR",
+    "assetClass": "Index ETF",
+    "financial": "N"
+  },
+  {
+    "ticker": "BANDHAN-N50",
+    "name": "Bandhan Nifty 50 Index Fund",
+    "broker": "Zerodha",
+    "sector": "Broad Index",
+    "ccy": "INR",
+    "assetClass": "MF Index",
+    "financial": "N"
+  },
+  {
+    "ticker": "ICICI-OVERNIGHT",
+    "name": "ICICI Pru Overnight Fund",
+    "broker": "Zerodha",
+    "sector": "Cash-like",
+    "ccy": "INR",
+    "assetClass": "Liquid/Debt",
+    "financial": "N"
+  },
+  {
+    "ticker": "NVDA",
+    "name": "NVIDIA",
+    "broker": "INDmoney (US)",
+    "sector": "Semiconductors / AI",
+    "ccy": "USD",
+    "assetClass": "US Equity/ETF",
+    "financial": "N"
+  },
+  {
+    "ticker": "SOXL",
+    "name": "Direxion Daily Semiconductor Bull 3X",
+    "broker": "INDmoney (US)",
+    "sector": "Semiconductors (3x leveraged)",
+    "ccy": "USD",
+    "assetClass": "US Equity/ETF",
+    "financial": "N"
+  },
+  {
+    "ticker": "VOO",
+    "name": "Vanguard S&P 500 ETF",
+    "broker": "INDmoney (US)",
+    "sector": "US Broad Index",
+    "ccy": "USD",
+    "assetClass": "US Equity/ETF",
+    "financial": "N"
+  },
+  {
+    "ticker": "QQQM",
+    "name": "Invesco Nasdaq 100 ETF",
+    "broker": "INDmoney (US)",
+    "sector": "US Tech (Nasdaq 100)",
+    "ccy": "USD",
+    "assetClass": "US Equity/ETF",
+    "financial": "N"
+  },
+  {
+    "ticker": "SPCX",
+    "name": "SpaceX (Space Exploration Technologies)",
+    "broker": "INDmoney (US)",
+    "sector": "Aerospace / Space",
+    "ccy": "USD",
+    "assetClass": "US Equity/ETF",
+    "financial": "N"
+  },
+  {
+    "ticker": "NYKAA",
+    "name": "FSN E-Commerce (Nykaa)",
+    "broker": "Upstox",
+    "sector": "Consumer Internet",
+    "ccy": "INR",
+    "assetClass": "Stock",
+    "financial": "N"
+  },
+  {
+    "ticker": "GLAND",
+    "name": "Gland Pharma",
+    "broker": "Upstox",
+    "sector": "Pharma",
+    "ccy": "INR",
+    "assetClass": "Stock",
+    "financial": "N"
+  },
+  {
+    "ticker": "BHARTIARTL",
+    "name": "Bharti Airtel",
+    "broker": "Upstox",
+    "sector": "Telecom",
+    "ccy": "INR",
+    "assetClass": "Stock",
+    "financial": "N"
+  }
+]
