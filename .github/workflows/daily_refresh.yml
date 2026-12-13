@@ -1,18 +1,25 @@
-name: Refresh WealthPulse Market Feed
+name: Refresh WealthPulse Feeds (4-Feed Architecture)
 
 on:
   workflow_dispatch:
+    inputs:
+      mode:
+        description: "Feed refresh mode (all, daily, quarterly, weekly)"
+        required: false
+        default: "all"
   schedule:
-    # 4:30 PM IST (11:00 UTC) Mon-Fri after NSE/BSE close
+    # Daily EOD market & technical refresh (4:30 PM IST Mon-Fri after NSE/BSE close)
     - cron: "0 11 * * 1-5"
-    # 3:00 AM IST (21:30 UTC) Tue-Sat after US market close
+    # Daily US market close refresh (3:00 AM IST Tue-Sat)
     - cron: "30 21 * * 1-5"
+    # Weekly Sector P/E table refresh (Sunday 10:00 AM IST)
+    - cron: "30 4 * * 0"
 
 permissions:
   contents: write
 
 jobs:
-  update-feed:
+  update-feeds:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -28,15 +35,14 @@ jobs:
           pip install --upgrade pip
           pip install yfinance pandas requests beautifulsoup4
 
-      - name: Run market feed updater
-        run: python update_market_feed.py
+      - name: Run 4-feed market & fundamental updater
+        run: python update_market_feed.py --mode "${{ github.event.inputs.mode || 'all' }}"
 
-      - name: Commit updated market_feed.json
-      - name: Commit updated market_feed.json
+      - name: Commit updated JSON feeds & snapshot
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add market_feed.json
-          git diff --staged --quiet || git commit -m "chore: update market_feed.json [skip ci]"
+          git add market_feed.json fundamentals.json sector_pe.json snapshots/
+          git diff --staged --quiet || git commit -m "chore: refresh market, fundamental & sector feeds [skip ci]"
           git pull --rebase origin main
           git push
