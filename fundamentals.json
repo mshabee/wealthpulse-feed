@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2026-12-21",
   "fundamentals": {
     "MANKIND": {
       "roce": 13.5,
@@ -7,9 +7,9 @@
       "cagr3y": 17.0,
       "de": 0.3,
       "inst": 0.07,
-      "pe": 50.2,
+      "pe": 49.5,
       "fin": "N",
-      "fetchedAt": "2026-12-20"
+      "fetchedAt": "2026-12-21"
     },
     "ACMESOLAR": {
       "roce": 8.91,
@@ -17,9 +17,9 @@
       "cagr3y": 150.0,
       "de": 3.3,
       "inst": 0.41,
-      "pe": 38.1,
+      "pe": 37.6,
       "fin": "N",
-      "fetchedAt": "2026-12-20"
+      "fetchedAt": "2026-12-21"
     },
     "MOTHERSON": {
       "roce": 13.4,
@@ -27,9 +27,9 @@
       "cagr3y": 40.0,
       "de": 0.48,
       "inst": 0.34,
-      "pe": 36.2,
+      "pe": 35.9,
       "fin": "N",
-      "fetchedAt": "2026-12-20"
+      "fetchedAt": "2026-12-21"
     },
     "ETERNAL": {
       "roce": 2.48,
@@ -37,9 +37,9 @@
       "cagr3y": 31.0,
       "de": 0.18,
       "inst": 0.93,
-      "pe": 803.0,
+      "pe": 786.0,
       "fin": "N",
-      "fetchedAt": "2026-12-20"
+      "fetchedAt": "2026-12-21"
     },
     "DLF": {
       "roce": 6.32,
@@ -47,9 +47,9 @@
       "cagr3y": 28.0,
       "de": 0.01,
       "inst": 0.15,
-      "pe": 42.7,
+      "pe": 42.6,
       "fin": "N",
-      "fetchedAt": "2026-12-20"
+      "fetchedAt": "2026-12-21"
     },
     "SCHNEIDER": {
       "roce": 29.6,
@@ -67,9 +67,9 @@
       "cagr3y": -4.0,
       "de": 0.22,
       "inst": 2.75,
-      "pe": 14.4,
+      "pe": 14.2,
       "fin": "N",
-      "fetchedAt": "2026-12-20"
+      "fetchedAt": "2026-12-21"
     },
     "MEDANTA": {
       "roce": 17.4,
@@ -77,9 +77,9 @@
       "cagr3y": 19.0,
       "de": 0.31,
       "inst": 0.58,
-      "pe": 66.3,
+      "pe": 65.0,
       "fin": "N",
-      "fetchedAt": "2026-12-20"
+      "fetchedAt": "2026-12-21"
     },
     "MARICO": {
       "roce": 47.0,
@@ -87,9 +87,9 @@
       "cagr3y": 11.0,
       "de": 0.24,
       "inst": 0.09,
-      "pe": 62.6,
+      "pe": 61.2,
       "fin": "N",
-      "fetchedAt": "2026-12-20"
+      "fetchedAt": "2026-12-21"
     },
     "BHEL": {
       "roce": 9.14,
@@ -97,9 +97,9 @@
       "cagr3y": 36.0,
       "de": 0.22,
       "inst": -0.13,
-      "pe": 55.0,
+      "pe": 54.7,
       "fin": "N",
-      "fetchedAt": "2026-12-20"
+      "fetchedAt": "2026-12-21"
     },
     "LENSKART": {
       "roce": 8.08,
@@ -107,9 +107,9 @@
       "cagr3y": 112.0,
       "de": 0.37,
       "inst": 8.75,
-      "pe": 162.0,
+      "pe": 158.0,
       "fin": "N",
-      "fetchedAt": "2026-12-20"
+      "fetchedAt": "2026-12-21"
     },
     "ARVIND": {
       "roce": 14.7,
@@ -117,9 +117,9 @@
       "cagr3y": 6.0,
       "de": 0.63,
       "inst": 2.64,
-      "pe": 33.3,
+      "pe": 33.5,
       "fin": "N",
-      "fetchedAt": "2026-12-20"
+      "fetchedAt": "2026-12-21"
     },
     "SBIN": {
       "roce": 6.13,
@@ -127,9 +127,9 @@
       "cagr3y": 14.0,
       "de": null,
       "inst": -0.05,
-      "pe": 12.0,
+      "pe": 11.7,
       "fin": "Y",
-      "fetchedAt": "2026-12-20"
+      "fetchedAt": "2026-12-21"
     },
     "GROWW": {
       "roce": 37.3,
@@ -137,9 +137,9 @@
       "cagr3y": 66.0,
       "de": 0.01,
       "inst": 6.66,
-      "pe": 57.3,
+      "pe": 56.1,
       "fin": "N",
-      "fetchedAt": "2026-12-20"
+      "fetchedAt": "2026-12-21"
     },
     "INOXINDIA": {
       "roce": 33.5,
@@ -147,9 +147,9 @@
       "cagr3y": 19.0,
       "de": 0.02,
       "inst": -0.46,
-      "pe": 92.0,
+      "pe": 92.3,
       "fin": "N",
-      "fetchedAt": "2026-12-20"
+      "fetchedAt": "2026-12-21"
     },
     "ADANIPORTS": {
       "roce": 14.1,
@@ -157,9 +157,9 @@
       "cagr3y": 27.0,
       "de": 0.63,
       "inst": 0.03,
-      "pe": 30.4,
+      "pe": 30.3,
       "fin": "N",
-      "fetchedAt": "2026-12-20"
+      "fetchedAt": "2026-12-21"
     },
     "BEL": {
       "roce": 36.4,
@@ -167,9 +167,9 @@
       "cagr3y": 27.0,
       "de": 0.0,
       "inst": -0.19,
-      "pe": 47.9,
+      "pe": 48.7,
       "fin": "N",
-      "fetchedAt": "2026-12-20"
+      "fetchedAt": "2026-12-21"
     },
     "BIOCON": {
       "roce": 3.61,
@@ -179,7 +179,7 @@
       "inst": 6.39,
       "pe": 104.0,
       "fin": "N",
-      "fetchedAt": "2026-12-20"
+      "fetchedAt": "2026-12-21"
     },
     "RBLBANK": {
       "roce": 5.81,
@@ -187,9 +187,9 @@
       "cagr3y": -2.0,
       "de": null,
       "inst": 1.52,
-      "pe": 53.9,
+      "pe": 52.7,
       "fin": "Y",
-      "fetchedAt": "2026-12-20"
+      "fetchedAt": "2026-12-21"
     },
     "ASHOKLEY": {
       "roce": 13.6,
@@ -197,9 +197,9 @@
       "cagr3y": 45.0,
       "de": 3.77,
       "inst": 0.11,
-      "pe": 22.8,
+      "pe": 22.4,
       "fin": "N",
-      "fetchedAt": "2026-12-20"
+      "fetchedAt": "2026-12-21"
     },
     "ATLANTAELE": {
       "roce": 45.3,
@@ -207,9 +207,9 @@
       "cagr3y": 32.0,
       "de": 0.07,
       "inst": -0.26,
-      "pe": 45.8,
+      "pe": 45.2,
       "fin": "N",
-      "fetchedAt": "2026-12-20"
+      "fetchedAt": "2026-12-21"
     },
     "CYIENTDLM": {
       "roce": 9.9,
@@ -217,9 +217,9 @@
       "cagr3y": 32.0,
       "de": 0.19,
       "inst": 0.12,
-      "pe": 80.9,
+      "pe": 82.2,
       "fin": "N",
-      "fetchedAt": "2026-12-20"
+      "fetchedAt": "2026-12-21"
     },
     "UTLSOLAR": {
       "roce": 35.1,
@@ -227,9 +227,9 @@
       "cagr3y": 92.4,
       "de": 0.63,
       "inst": -1.09,
-      "pe": 25.3,
+      "pe": 24.1,
       "fin": "N",
-      "fetchedAt": "2026-12-20"
+      "fetchedAt": "2026-12-21"
     },
     "SONATSOFTW": {
       "roce": 30.7,
@@ -237,9 +237,9 @@
       "cagr3y": 4.0,
       "de": 0.33,
       "inst": -0.13,
-      "pe": 12.1,
+      "pe": 12.0,
       "fin": "N",
-      "fetchedAt": "2026-12-20"
+      "fetchedAt": "2026-12-21"
     },
     "HDFCBANK": {
       "roce": 7.02,
@@ -247,9 +247,9 @@
       "cagr3y": 18.0,
       "de": null,
       "inst": -0.74,
-      "pe": 16.9,
+      "pe": 16.7,
       "fin": "Y",
-      "fetchedAt": "2026-12-20"
+      "fetchedAt": "2026-12-21"
     },
     "IMFA": {
       "roce": 18.4,
@@ -257,9 +257,9 @@
       "cagr3y": 22.0,
       "de": 0.41,
       "inst": -0.75,
-      "pe": 9.01,
+      "pe": 9.07,
       "fin": "N",
-      "fetchedAt": "2026-12-20"
+      "fetchedAt": "2026-12-21"
     },
     "KPRMILL": {
       "roce": 19.6,
@@ -267,9 +267,9 @@
       "cagr3y": 2.0,
       "de": 0.05,
       "inst": -0.11,
-      "pe": 41.4,
+      "pe": 40.7,
       "fin": "N",
-      "fetchedAt": "2026-12-20"
+      "fetchedAt": "2026-12-21"
     },
     "TMCV": {
       "roce": 35.9,
@@ -277,9 +277,9 @@
       "cagr3y": 37.0,
       "de": 0.25,
       "inst": 0.86,
-      "pe": 21.9,
+      "pe": 21.3,
       "fin": "N",
-      "fetchedAt": "2026-12-20"
+      "fetchedAt": "2026-12-21"
     },
     "NAM-INDIA": {
       "roce": 43.8,
@@ -287,9 +287,9 @@
       "cagr3y": 28.0,
       "de": 0.02,
       "inst": 0.07,
-      "pe": 37.9,
+      "pe": 38.0,
       "fin": "N",
-      "fetchedAt": "2026-12-20"
+      "fetchedAt": "2026-12-21"
     },
     "ASHOKA": {
       "roce": 26.4,
@@ -297,9 +297,9 @@
       "cagr3y": 35.0,
       "de": 0.25,
       "inst": -1.48,
-      "pe": 4.72,
+      "pe": 4.6,
       "fin": "N",
-      "fetchedAt": "2026-12-20"
+      "fetchedAt": "2026-12-21"
     },
     "SUZLON": {
       "roce": 34.2,
@@ -307,9 +307,9 @@
       "cagr3y": 163.0,
       "de": 0.07,
       "inst": -1.4,
-      "pe": 20.2,
+      "pe": 19.3,
       "fin": "N",
-      "fetchedAt": "2026-12-20"
+      "fetchedAt": "2026-12-21"
     },
     "KOLTEPATIL": {
       "roce": -0.32,
@@ -317,9 +317,9 @@
       "cagr3y": 122.0,
       "de": 0.7,
       "inst": 0.72,
-      "pe": 30.0,
+      "pe": 29.9,
       "fin": "N",
-      "fetchedAt": "2026-12-20"
+      "fetchedAt": "2026-12-21"
     },
     "KERNEX": {
       "roce": 47.8,
@@ -327,9 +327,9 @@
       "cagr3y": 86.0,
       "de": 0.73,
       "inst": -1.29,
-      "pe": 7.42,
+      "pe": 7.44,
       "fin": "N",
-      "fetchedAt": "2026-12-20"
+      "fetchedAt": "2026-12-21"
     },
     "IRCTC": {
       "roce": 46.1,
@@ -337,9 +337,9 @@
       "cagr3y": 12.0,
       "de": 0.02,
       "inst": -0.74,
-      "pe": 25.4,
+      "pe": 25.1,
       "fin": "N",
-      "fetchedAt": "2026-12-20"
+      "fetchedAt": "2026-12-21"
     },
     "SEACOAST": {
       "roce": 24.57,
@@ -367,9 +367,9 @@
       "cagr3y": 122.0,
       "de": null,
       "inst": null,
-      "pe": 332.0,
+      "pe": 331.0,
       "fin": "N",
-      "fetchedAt": "2026-12-20"
+      "fetchedAt": "2026-12-21"
     },
     "GLAND": {
       "roce": 15.1,
@@ -377,9 +377,9 @@
       "cagr3y": 8.0,
       "de": null,
       "inst": null,
-      "pe": 44.1,
+      "pe": 43.3,
       "fin": "N",
-      "fetchedAt": "2026-12-20"
+      "fetchedAt": "2026-12-21"
     },
     "BHARTIARTL": {
       "roce": 17.6,
@@ -387,9 +387,9 @@
       "cagr3y": 45.0,
       "de": null,
       "inst": null,
-      "pe": 37.4,
+      "pe": 37.7,
       "fin": "N",
-      "fetchedAt": "2026-12-20"
+      "fetchedAt": "2026-12-21"
     }
   }
 }
