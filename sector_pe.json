@@ -2,8 +2,8 @@
   "updatedAt": "2026-12-22",
   "sectors": {
     "Asset Mgmt/Financials": 34.5,
-    "Auto (CV)": 22.4,
-    "Auto Ancillary": 35.9,
+    "Auto (CV)": 22.0,
+    "Auto Ancillary": 35.8,
     "Banking": 16.7,
     "Capital Goods": 40.35,
     "Consumer Durables": 29.15,
@@ -20,16 +20,16 @@
     "Infra/EPC": 8.5,
     "Logistics/Ports": 41.15,
     "Metals/Ferro Alloys": 14.5,
-    "Pharma": 49.5,
+    "Pharma": 49.4,
     "Pharma/Biotech": 60.65,
     "Power Equipment": 74.8,
-    "Real Estate": 42.6,
-    "Renewable Energy": 37.6,
+    "Real Estate": 42.4,
+    "Renewable Energy": 37.5,
     "Renewable/Capital Goods": 35.05,
     "Semiconductors / AI": 34.2,
     "Shipping": 14.0,
     "Telecom": 48.0,
-    "Textiles": 40.7,
+    "Textiles": 40.3,
     "Travel Services": 58.5
   }
 }
